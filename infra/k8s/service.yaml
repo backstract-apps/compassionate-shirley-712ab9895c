@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: compassionate-shirley-712ab9895c-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: compassionate-shirley-712ab9895c
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
